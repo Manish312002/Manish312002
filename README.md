@@ -1,9 +1,9 @@
 
 <div align="center">
 
-# Hi 👋, I'm Manish Bhoi
+# Hey there 👋, I'm Manish Bhoi
 
-### Backend Developer • MERN & PERN Stack • AI & RAG Enthusiast
+### Full-Stack Developer · Backend & AI Enthusiast · Building Scalable Web Apps
 
 <p align="center">
   <a href="mailto:mbhoi284@gmail.com">
@@ -11,9 +11,6 @@
   </a>
   <a href="https://linkedin.com/in/Manish312002">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Manish312002">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://manish-bhoi.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -32,75 +29,42 @@
 
 ---
 
-# 👨‍💻 About Me
+## 🧑‍💻 About Me
 
-I'm **Manish Bhoi**, a Software Developer from Maharashtra, India, with a passion for building scalable backend systems and AI-powered applications.
+I'm a Software Developer from **Maharashtra, India** who builds full-stack web applications with clean, scalable backends. Currently diving deep into **AI-powered apps**, **RAG pipelines**, and **modern system design**.
 
-- 🚀 Backend-focused Full Stack Developer
-- 💻 Building applications using **Node.js, Express.js, React.js, MongoDB & PostgreSQL**
-- 🤖 Exploring **Generative AI, RAG, LangChain, FastAPI & AI Agents**
-- 🏗️ Learning **Advanced System Design, Distributed Systems & Cloud Technologies**
-- 🌱 Continuously improving through real-world projects and open-source contributions
-- 🎯 Interested in Backend Engineering, AI, and Scalable Software Architecture
+- 🔭 Working on: **AI-powered Full Stack Applications** & **Architectural Visualization SaaS**
+- 🌱 Exploring: **LangChain, AI Agents, Advanced System Design, Cloud Architecture**
+- 💬 Ask me about: **Node.js, React, PostgreSQL, MongoDB, FastAPI, Python**
+- 📫 Reach me: **mbhoi284@gmail.com**
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,python,html,css" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql" />
-</p>
-
-### Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,vercel" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap&theme=dark" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&theme=dark" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql&theme=dark" alt="Databases" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" alt="Tools" />
 </p>
 
 ---
 
-# 🚀 Currently Working On
+## 🚀 Featured Projects
 
-- 🤖 AI-powered Full Stack Applications
-- 🧠 Retrieval-Augmented Generation (RAG)
-- ⚡ MERN & PERN Stack Projects
-- 🏗️ Scalable REST APIs
-- 📈 Advanced System Design
-- ☁️ Modern Backend Architecture
-
----
-
-# 📌 Featured Projects
-
-- 📚 **BookNest** — Full Stack Online Bookstore (PERN)
-- 🏠 **RentBuddy** — Rental Management Platform
-- 🤖 **AI Image Generator**
-- 📝 **MVBlog**
-- 🏛️ **Architectural Visualization SaaS** *(In Progress)*
+| Project | Description | Tech | Links |
+|---------|-------------|------|-------|
+| 📚 **BookNest** | Full-stack online bookstore with blog & community features | PERN Stack | [Repo](https://github.com/Manish312002/BOOKNEST-Ultimate-Online-Bookstore-and-Literary-Community) |
+| 🏠 **RentBuddy** | Rental management platform for landlords & tenants | MERN Stack | [Repo](https://github.com/Manish312002/RentBuddy) |
+| 🤖 **AI Image Generator** | AI-powered image generation app | Python, AI | [Repo](https://github.com/Manish312002/AI-Image-Generator) |
+| 📝 **MVBlog** | Blog management platform with auth & file uploads | Node.js, Express | [Repo](https://github.com/Manish312002/MVBLOG) |
+| 🏛️ **Arch Viz SaaS** | Architectural visualization platform *(In Progress)* | Full Stack | Coming Soon |
 
 ---
 
-# 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Manish312002&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
@@ -113,46 +77,10 @@ I'm **Manish Bhoi**, a Software Developer from Maharashtra, India, with a passio
 
 ---
 
-# 📈 Contribution Graph
+## 💻 LeetCode Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manish312002&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manish312002&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-# 💻 LeetCode Stats
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/mbhoi284?theme=dark&font=Nunito&ext=contest" />
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-📧 **Email:** <a href="mailto:mbhoi284@gmail.com">mbhoi284@gmail.com</a>
-
-💼 **LinkedIn:** https://linkedin.com/in/Manish312002
-
-🌐 **Portfolio:** https://manish-bhoi.vercel.app/
-
-💻 **GitHub:** https://github.com/Manish312002
-
-🧩 **HackerRank:** https://www.hackerrank.com/profile/mbhoi284
-
-⚡ **LeetCode:** https://leetcode.com/mbhoi284/
-
+  <img src="https://leetcard.jacoblin.cool/mbhoi284?theme=dark&font=Noto%20Sans&ext=heatmap" />
 </p>
 
 ---
